@@ -25,14 +25,14 @@ export LD_PRELOAD="Your Casper installation dir"/lib/libcasper.so
 <li><strong>Execution</strong>
 <p>You can set the number of ghost processes per node through the environment variable CSP_NG, it is set to 1 by default.</p>
 <p style="margin-bottom:1px">[Example 1]
-Running on 2 node, 2 ghost processes and 6 user processes on eacn node.</p>
+Running on 2 node, 2 ghost processes and 6 user processes on each node.</p>
 <pre style="border:1px solid gray;padding:5 5 5 5px">
 export CSP_NG=2
 mpiexec -np 16 -ppn 8 ./test
 </pre>
 
 <p style="margin-bottom:1px">[Example 2]
-Running on 4 node, 4 ghost processes and 20 user processes on eacn node.</p>
+Running on 4 node, 4 ghost processes and 20 user processes on each node.</p>
 <pre style="border:1px solid gray;padding:5 5 5 5px">
 export CSP_NG=4
 mpiexec -np 96 -ppn 24 ./test
