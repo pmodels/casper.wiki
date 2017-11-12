@@ -7,6 +7,10 @@
 <p>More information of Casper can be found at the project homepage: <a href="http://www.mcs.anl.gov/project/casper" target="_blank"><strong>http://www.mcs.anl.gov/project/casper</strong></a>
 </p>
 </div>
+
+Travis Build <img src="https://travis-ci.org/pmodels/casper.svg?branch=master" alt="Travis Build Status">:
+<a href="https://travis-ci.org/pmodels/casper" target="_blank"><strong>https://travis-ci.org/pmodels/casper</strong></a>
+
 <br >
 <p style="margin-bottom:1px"><strong><span style="color: #4d7508;font-size: 13pt">Support and Bug Reporting</span></strong></p>
 <div style="padding-top:5px;border-top:3px solid #4d7508">
