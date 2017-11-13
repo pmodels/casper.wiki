@@ -8,10 +8,14 @@
 </p>
 </div>
 
-Travis Build <img src="https://travis-ci.org/pmodels/casper.svg?branch=master" alt="Travis Build Status">:
-<a href="https://travis-ci.org/pmodels/casper" target="_blank"><strong>https://travis-ci.org/pmodels/casper</strong></a>
+<p style="margin-bottom:1px"><strong><span style="color: #4d7508;font-size: 13pt">Test Status</span></strong></p>
+<div style="padding-top:5px;border-top:3px solid #4d7508">
+<a href="https://travis-ci.org/pmodels/casper" target="_blank">Travis Build</a> with [MPICH v3.3a2 | OpenMPI v3.0, OSX | Ubuntu] 
+<a href="https://travis-ci.org/pmodels/casper" target="_blank"><img src="https://travis-ci.org/pmodels/casper.svg?branch=master" alt="Travis Build Status"></a>
 
-<br >
+<a href="https://jenkins.mpich.org/view/casper/" target="_blank">Jenkins Build</a> with [MPICH v3.2.1, Casper test suite |  ARMCI-MPI test suite | MPICH test suite] 
+</div>
+
 <p style="margin-bottom:1px"><strong><span style="color: #4d7508;font-size: 13pt">Support and Bug Reporting</span></strong></p>
 <div style="padding-top:5px;border-top:3px solid #4d7508">
 If you have problems that need any assistance about the Casper installation and usage, or you have found a bug in Casper, please contact <a href="mailto:casper-users@lists.mpich.org"><strong>casper-users@lists.mpich.org</strong></a> mailing list. In order to avoid spam, we request you to <a href="https://lists.mpich.org/mailman/listinfo/casper-users" target="_blank"><strong>subscribe</strong></a> to this list before sending an email.
